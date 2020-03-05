@@ -45,5 +45,3 @@ Here's a list of features it has in store:
 5. Check if the plugin is installed by typing "pl" in the console or "/pl" in-game.
 
 6. If the plugin is in the list and green you've successfully installed the plugin!
-
-`AdvancedTeleport by Niestrat99 & Thatsmusic99 2019-2020`
