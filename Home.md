@@ -1,14 +1,14 @@
-**# Welcome to the Wiki page of AdvancedTeleport!**
+# Welcome to the Wiki page of AdvancedTeleport!
 
-**A short explaination of what AdvancedTeleport is about:**
-AdvancedTeleport is a Minecraft server plugin that's based on teleportation stuff.
-It first was just a simple plugin that only had those generic teleport commands like /tpa and such but after a while more and more things were added which made this plugin even better!
+**A short explanation of what AdvancedTeleport is about:**
+AdvancedTeleport is a Minecraft server plugin that's intended to make teleportation easy yet advanced.
+At first, it was just a simple plugin that only had generic teleport commands like /tpa and such but after a while, more and more things were added which made this plugin even better!
 
 Here's a list of features it has in store:
 
 * Commands (duh)
 
-* Command cooldowns which prevents players from spamming certain commands
+* Command cooldowns which prevent players from spamming certain commands
 
 * Ability to take care of multiple pending teleport requests - This may be the first plugin that won't overwrite a player's teleport request when another player sends you one
 
