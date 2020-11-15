@@ -1,5 +1,4 @@
-i'm working on it >:(
-
 ![](https://i.imgur.com/QB2FUAF.png)
 
+working on it >:(
 - [Permissions](https://github.com/lucko/LuckPerms/wiki/Permissions)
