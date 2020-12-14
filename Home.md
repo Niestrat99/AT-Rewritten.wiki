@@ -1,7 +1,7 @@
-# Welcome to the Wiki page of AdvancedTeleport!
+![](https://camo.githubusercontent.com/04f56624d069f5fbc90221355a33f6961db5c9ec03b6cb561d16d4a113889b98/68747470733a2f2f6d656469612e646973636f72646170702e6e65742f6174746163686d656e74732f3533373636393231303532303831333536382f3737373938313734333738353138313232362f61745f7469746c652e706e673f77696474683d31343433266865696768743d343638)
 
-**A short explanation of what AdvancedTeleport is about:**
-AdvancedTeleport is a Minecraft server plugin that's intended to make teleportation easy yet advanced.
+## About
+Advanced Teleport is a Minecraft server plugin that's intended to make teleportation easy yet advanced.  
 At first, it was just a simple plugin that only had generic teleport commands like /tpa and such but after a while, more and more things were added which made this plugin even better!
 
 Here's a list of features it has in store:
