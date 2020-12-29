@@ -1,6 +1,7 @@
 Like many other plugins, Advanced Teleport has its unique set of permissions which control how users can interact with the plugin. Two major "parent" permissions are `at.member.*` - which gives permission to all member-oriented features - and `at.admin.*` - which gives permission to the majority of 
 admin-oriented features and other potentially dangerous features you may not want some of those sketchy friends to use.
 
+> NOTE: AT does have an option which allows you to manage 
 ## Member-oriented Permissions
 
 | Permission               | Description                    |
