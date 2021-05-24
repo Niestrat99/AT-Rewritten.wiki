@@ -6,56 +6,56 @@ A full list of commands for Advanced Teleport, including their permissions and u
 
 # Contents
 ### Member Commands
-- /tpa
-- /tpahere
-- /tpcancel
-- /tpayes
-- /tpano
-- /tpblock
-- /tpunblock
-- /tpalist
-- /toggletp
-- /tpon
-- /tpoff
-- /rtp
-- /warp
-- /warps
-- /spawn
-- /home
-- /homes
-- /sethome
-- /delhome
-- /movehome
-- /setmainhome
-- /athelp
-- /back
+- [/tpa](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpa)
+- [/tpahere](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpahere)
+- [/tpcancel](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpcancel)
+- [/tpayes](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpayes)
+- [/tpano](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpano)
+- [/tpblock](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpblock)
+- [/tpunblock](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpunblock)
+- [/tpalist](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpalist)
+- [/toggletp](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#toggletp)
+- [/tpon](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpon)
+- [/tpoff](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpoff)
+- [/rtp](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#rtp)
+- [/warp](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#warp)
+- [/warps](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#warps)
+- [/spawn](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#spawn)
+- [/home](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#home)
+- [/homes](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#homes)
+- [/sethome](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#sethome)
+- [/delhome](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#delhome)
+- [/movehome](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#movehome)
+- [/setmainhome](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#setmainhome)
+- [/athelp](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#athelp)
+- [/back](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#back)
 
 ### Admin Commands
-- /tpo
-- /tpohere
-- /tpaall
-- /setspawn
-- /setwarp
-- /delwarp
-- /movewarp
-- /tpoffline
-- /tpofflinehere
-- /atreload
-- /atinfo
-- /tploc
+- [/tpo](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpo)
+- [/tpohere](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpohere)
+- [/tpaall](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpaall)
+- [/setspawn](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#setspawn)
+- [/setwarp](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#setwarp)
+- [/delwarp](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#delwarp)
+- [/movewarp](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#movewarp)
+- [/tpoffline](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpoffline)
+- [/tpofflinehere](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tpofflinehere)
+- [/atreload](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#atreload)
+- [/atinfo](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#atinfo)
+- [/tploc](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#tploc)
 
 ### SNAPSHOT commands
-- /spawn (NEW)
-- /setspawn (NEW)
-- /mirrorspawn
-- /setmainspawn
-- /removespawn
-- /at
-- /at info
-- /at help
+- [/spawn (NEW)](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#spawn-new)
+- [/setspawn (NEW)](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#setspawn-new)
+- [/mirrorspawn](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#mirrorspawn)
+- [/setmainspawn](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#setmainspawn)
+- [/removespawn](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#removespawn)
+- [/at](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at)
+- [/at info](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at-info)
+- [/at help](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at-help)
 - /at reload
-- /at import
-- /at export
+- [/at import](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at-import)
+- [/at export](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at-export)
 
 # Member Commands
 ### `/tpa`
@@ -285,11 +285,13 @@ A full list of commands for Advanced Teleport, including their permissions and u
 **Usage:** /atreload  
 **Description:** Reloads all configuration within the plugin.  
 **Permission:** at.admin.reload
+> NOTE: This command is to be replaced by `/at info` in v5.5.
 ***
 ### `/atinfo`
 **Usage:** /atinfo  
 **Description:** Shows the majority of plugin information, such as version.  
 **Permission:** at.admin.info
+> NOTE: This command is to be replaced by `/at reload` in v5.5.
 ***
 ### `/tploc`
 **Usage:** /tploc \<X> \<Y> \<Z> \[Yaw] \[Pitch] \[World] \[Player] \[noflight|precise]  
@@ -359,6 +361,11 @@ A full list of commands for Advanced Teleport, including their permissions and u
 **Arguments:** 
 - `[Category]` - A category of which includes any of the following: `Teleport`, `Warps`, `Spawn`, `RandomTP`, `Homes` and `Admin`. Extra commands are provided with the permission `at.admin.help`.
 - `[Page Number]` - The page in the help menu to check.
+***
+### `/at reload`
+**Usage:** /at reload  
+**Description:** Reloads all configuration within the plugin.  
+**Permission:** at.member.core.reload
 ***
 ### `/at import`
 **Usage:** /at import \<Plugin> \[Data]  
