@@ -53,7 +53,7 @@ A full list of commands for Advanced Teleport, including their permissions and u
 - [/at](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at)
 - [/at info](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at-info)
 - [/at help](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at-help)
-- /at reload
+- [/at reload](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at-reload)
 - [/at import](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at-import)
 - [/at export](https://github.com/Niestrat99/AT-Rewritten/wiki/Commands#at-export)
 
